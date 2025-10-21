@@ -19,8 +19,15 @@ Entrant Use Case Flows
 <img width="5108" height="450" alt="Component 1" src="https://github.com/user-attachments/assets/c7885b8e-df2e-4bb7-92b1-b657f9267ccb" />
 
 
+
 Organizer Use Case Flows 
 <img width="5429" height="450" alt="Component 2" src="https://github.com/user-attachments/assets/d32094a4-9c92-45fa-adf7-ed6a2437f98f" />
+
+
+
+Admin Use Case Flows 
+<img width="2660" height="450" alt="Component 3" src="https://github.com/user-attachments/assets/ac236803-a7c6-41e1-bdbe-9149442c2d13" />
+
 
 
 
