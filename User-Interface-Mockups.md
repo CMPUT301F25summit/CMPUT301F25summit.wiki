@@ -26,7 +26,7 @@ Entrant Use Case Flows
 
 Organizer Use Case Flows 
 
-<img width="5529" height="500" alt="Component 2" src="https://github.com/user-attachments/assets/d32094a4-9c92-45fa-adf7-ed6a2437f98f" />
+<img width="1086" height="783" alt="Component 2" src="https://github.com/user-attachments/assets/d32094a4-9c92-45fa-adf7-ed6a2437f98f" />
 
 
 
