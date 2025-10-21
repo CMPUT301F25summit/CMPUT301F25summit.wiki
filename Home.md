@@ -1,7 +1,7 @@
 Welcome to the CMPUT301F25summit wiki!
 
 
-Group Name: <summit> 
+Group Name: summit 
 
 Group Members(ccid): 
 - rabewar 
