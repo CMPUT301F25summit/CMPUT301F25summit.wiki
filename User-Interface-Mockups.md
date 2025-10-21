@@ -16,7 +16,7 @@
 
 ***
 Entrant Use Case Flows 
-<img width="5108" height="350" alt="Component 1" src="https://github.com/user-attachments/assets/c7885b8e-df2e-4bb7-92b1-b657f9267ccb" />
+<img width="5108" height="450" alt="Component 1" src="https://github.com/user-attachments/assets/c7885b8e-df2e-4bb7-92b1-b657f9267ccb" />
 
 
 
