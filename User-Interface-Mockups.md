@@ -35,7 +35,7 @@ Organizer Use Case Flows
 
 Admin Use Case Flows 
 
-<img width="2300" height="700" alt="Component 3" src="https://github.com/user-attachments/assets/ac236803-a7c6-41e1-bdbe-9149442c2d13" />
+<img width="1920" height="300" alt="Component 3" src="https://github.com/user-attachments/assets/ac236803-a7c6-41e1-bdbe-9149442c2d13" />
 
 
 
